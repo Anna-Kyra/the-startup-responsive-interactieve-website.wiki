@@ -1,1 +1,6 @@
 Welcome to the the-startup-responsive-interactieve-website wiki!
+[1. Analyseren](https://github.com/Anna-Kyra/the-startup-responsive-interactieve-website/wiki/1.-analyseren)
+2. Ontwerpen
+3. Bouwen
+4. Integreren
+5. Testen
