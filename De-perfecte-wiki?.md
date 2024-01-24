@@ -13,3 +13,14 @@ Leden van de presentatie:
 * Viktor
 
 We dachten eraan om issues te gebruiken met de label documentation en dit dan elke week in een nieuwe issue zetten, dit kan per persoon in een team of individueel voor solo projecten. Hierna moet je dit linken in je wiki en kan je het bespreken in een standup, en documenteren onder week 1, waaronder je paginas toevoegt per fase dat je doorlopen hebt als team of individueel
+
+Tips van de presentaties:
+* volgens portflow indicatoren 
+> Handig voor ons, maar niet voor mensen buiten de studie
+
+* chronologische volgorde
+> We kunnen de DLC niet loslaten
+
+* Standup + backlog + chronologische volgorde
+> Misschien dubbel
+> wel nice wanneer je eindigt met issues en die meeneemt naar de volgende week
