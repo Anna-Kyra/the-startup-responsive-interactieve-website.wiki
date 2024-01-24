@@ -24,3 +24,6 @@ Tips van de presentaties:
 * Standup + backlog + chronologische volgorde
 > Misschien dubbel
 > wel nice wanneer je eindigt met issues en die meeneemt naar de volgende week
+
+Goeie wiki:
+* https://github.com/wooorm - Titus Wormer
